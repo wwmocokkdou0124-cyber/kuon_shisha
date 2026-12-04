@@ -1009,3 +1009,4 @@ category10/entry120（14.3%）、category10/entry111（7.5%）、category3/entry
 12/4 置換の確認（全351ページ）：新URL 345本に変わった。残り＝①スマホ固定メニュー 351ページ（全体設定）②本文の2列ボタン（layout_box）20記事・23本：category4/（一覧）・entry89・54・55・56・57・58・296（2）・312（2）・329（2）・330（2）、category10/（一覧）、category11/（一覧）・entry214〜219 ③office-kuon.com 2本。トップページ3本・category16/ は直っている
 
 12/4 再確認：kensetsukyoka-aichi.jp 全351ページのLINEリンク719本がすべて https://lin.ee/yiuRI4g に変わった（古いURL 0本）。office-kuon.com は古いURL 2本が残っている
+12/4 office-kuon.com のLINE 2本も https://lin.ee/yiuRI4g に修正済み（https:// の二重入力を直した）。両サイトとも差し替え完了
