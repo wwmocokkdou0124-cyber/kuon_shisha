@@ -6,7 +6,7 @@
 
 ## 冒頭の枠の形（各記事の中身は下）
 ```html
-<div class="grnbox"><p><b>【見出し】</b><br>【サービス名】：【料金】　<a href="【URL】">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>【見出し】</b><br>【サービス名】：【料金】　<a href="【URL】">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 
 ## 1. 下請業者も主任技術者の配置が必要（GA4 44PV・3か月47クリック）
@@ -14,7 +14,7 @@ URL：https://kensetsukyoka-aichi.jp/category8/entry73.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>これから建設業許可を取る下請の方へ</b><br>建設業許可の新規申請代行：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>これから建設業許可を取る下請の方へ</b><br>建設業許可の新規申請代行：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：冒頭「『うちは下請だから…』——…結論として、建設業許可を持つ下請業者は、…主任技術者を配置しなければなりません。」の段落の後
@@ -26,7 +26,7 @@ URL：https://kensetsukyoka-aichi.jp/category9/entry86.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>名簿づくりから経審の申請までまとめて任せたい方へ</b><br>経営事項審査（経審）の申請代行：165,000円（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry57.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>名簿づくりから経審の申請までまとめて任せたい方へ</b><br>経営事項審査（経審）の申請代行：165,000円（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry57.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：見出し「名簿に載せられる人」の最初の段落（「技術職員名簿（別紙二）には、審査基準日以前に6ヶ月を超えて…」）の後
@@ -38,7 +38,7 @@ URL：https://kensetsukyoka-aichi.jp/category8/entry72.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>営業所技術者等や役員が変わったときは届出が必要です</b><br>建設業許可の変更届の代行：33,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry312.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>営業所技術者等や役員が変わったときは届出が必要です</b><br>建設業許可の変更届の代行：33,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry312.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：見出し「『交代』ではなく法律上必要になる変更もあります」の最後の段落の後
@@ -50,7 +50,7 @@ URL：https://kensetsukyoka-aichi.jp/category6/entry47.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>実務経験証明書の作成から申請まで任せたい方へ</b><br>建設業許可の新規申請代行：165,000円〜（税込。営業所技術者等を実務経験で証明する場合は加算あり）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>実務経験証明書の作成から申請まで任せたい方へ</b><br>建設業許可の新規申請代行：165,000円〜（税込。営業所技術者等を実務経験で証明する場合は加算あり）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：冒頭「『資格は持っていないが、10年やってきた』——…」の段落の後
@@ -62,7 +62,7 @@ URL：https://kensetsukyoka-aichi.jp/category8/entry65.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>特定建設業の許可が必要になった方へ</b><br>建設業許可の申請代行（新規・一般から特定への切り替え）：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>特定建設業の許可が必要になった方へ</b><br>建設業許可の申請代行（新規・一般から特定への切り替え）：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：「▶これら複数工事に係る下請金額の合計が5,000万円（建築一式8,000万円）以上／特定建設業の許可が必要になり、…」の箇条書きの後
@@ -74,7 +74,7 @@ URL：https://kensetsukyoka-aichi.jp/category8/entry66.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>これから建設業許可を取る方へ</b><br>建設業許可の新規申請代行：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>これから建設業許可を取る方へ</b><br>建設業許可の新規申請代行：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：見出し「主任技術者になれる人の要件」の「主任技術者の資格要件は、一般建設業の営業所技術者（旧・専任技術者）の要件と同じです…」の段落の後
@@ -86,7 +86,7 @@ URL：https://kensetsukyoka-aichi.jp/category8/entry67.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>監理技術者が必要な工事を受ける前に、特定建設業の許可が必要です</b><br>建設業許可の申請代行（一般から特定への切り替え）：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>監理技術者が必要な工事を受ける前に、特定建設業の許可が必要です</b><br>建設業許可の申請代行（一般から特定への切り替え）：165,000円〜（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry89.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：見出し「その前に特定建設業許可が必要です」の最後の段落の後
@@ -98,7 +98,7 @@ URL：https://kensetsukyoka-aichi.jp/category3/entry11.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>許可を取った後の毎年の手続きもお任せください</b><br>決算変更届（事業年度終了届）の提出代行：1期39,600円（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry54.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>許可を取った後の毎年の手続きもお任せください</b><br>決算変更届（事業年度終了届）の提出代行：1期39,600円（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry54.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：見出し「記載内容が変わったとき」の最後の段落の後
@@ -110,7 +110,7 @@ URL：https://kensetsukyoka-aichi.jp/category19/entry315.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>自分で作るのが大変な方へ</b><br>決算変更届（事業年度終了届）の提出代行：1期39,600円（税込・何期分たまっていても対応）　<a href="https://kensetsukyoka-aichi.jp/category4/entry54.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>自分で作るのが大変な方へ</b><br>決算変更届（事業年度終了届）の提出代行：1期39,600円（税込・何期分たまっていても対応）　<a href="https://kensetsukyoka-aichi.jp/category4/entry54.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：書類の一覧の表（最初の見出しの後）の下
@@ -122,7 +122,7 @@ URL：https://kensetsukyoka-aichi.jp/category9/entry87.html
 
 **① 冒頭の枠**（書いた人の枠のすぐ下）
 ```html
-<div class="grnbox"><p><b>CCUSの加点を含めて経審をまとめて任せたい方へ</b><br>経営事項審査（経審）の申請代行：165,000円（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry57.html">詳しく見る</a><br>初回のご相談は無料です（電話 080-6948-1054・メール・LINE）</p></div>
+<div class="grnbox"><p><b>CCUSの加点を含めて経審をまとめて任せたい方へ</b><br>経営事項審査（経審）の申請代行：165,000円（税込）　<a href="https://kensetsukyoka-aichi.jp/category4/entry57.html">詳しく見る</a><br>初回のご相談は無料です（<a href="tel:08069481054">電話 080-6948-1054</a>・<a href="https://kensetsukyoka-aichi.jp/script/mailform/inquire/">メール</a>・<a href="https://lin.ee/yiuRI4g">LINE</a>）</p></div>
 ```
 **② 文の途中のリンク**
 - 場所：見出し「CCUS登録だけでは加点になりません」の最後の段落の後
